@@ -29,7 +29,7 @@ npm run build    # kiểm tra trước khi deploy
 
 ## Deploy
 
-Đưa thư mục này lên một repo GitHub, vào vercel.com, chọn **Add New > Project** và import repo. Không cần chỉnh cài đặt nào.
+Trang đang chạy tại https://thinh-portfolio-alpha.vercel.app (project `thinh-portfolio` trên Vercel). Để cập nhật, chạy `vercel deploy --prod` trong thư mục này.
 
 ## Hình ảnh
 
