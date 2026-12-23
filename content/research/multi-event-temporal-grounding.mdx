@@ -1,0 +1,34 @@
+---
+title: "Sub-Event Ranking and Whole-Video Candidate Search for Multi-Event Temporal Grounding in a Hybrid Multimodal Retrieval System"
+date: "2026-09-30"
+period: "Jun – Sep 2026"
+type: paper
+status: "Accepted to SOICT 2026"
+featured: true
+tags: ["video retrieval", "multimodal", "temporal grounding"]
+summary: "Describe several events, and the system finds the video where they happen and the moment of each one, in order."
+code: ""
+pdf: ""
+externalUrl: ""
+---
+
+Co-author. Accepted to SOICT 2026, which had a 32.4% acceptance rate.
+
+## The problem
+
+Imagine remembering a video only as a short story: someone opens a door, then lights a candle, then a crowd starts to clap. Finding it means more than matching one picture. The system has to find a video that contains every event, and point to the moment each one happens, in the right order.
+
+## What we did
+
+- Developed an event-level scoring pipeline that ranks each event across videos.
+- Built a sequential video search system using two vision-language encoders, PE-Core and SigLIP2.
+- Established a benchmark of 675 queries and a strict metric, seq@k, for judging whether a whole sequence is located correctly.
+
+## Results
+
+| Measure | Result |
+| --- | --- |
+| Top-10 retrieval | 75% (+12%) |
+| Exact sequence localization, seq@1s | 1.67% → 8.67% |
+
+Locating a full sequence to within a second is still hard. The score improved more than five times, and there is a lot of room left.
